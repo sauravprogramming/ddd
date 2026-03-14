@@ -1,0 +1,81 @@
+#lcna-panel {
+  position: fixed;
+  top: 90px;
+  right: 18px;
+  width: 330px;
+  z-index: 9999;
+  background: #ffffff;
+  border: 1px solid #d9dde3;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.15);
+  padding: 14px;
+  font-family: Arial, sans-serif;
+  color: #0a0a0a;
+}
+
+#lcna-panel h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+#lcna-panel header p {
+  margin: 5px 0 10px;
+  color: #4b5563;
+  font-size: 12px;
+}
+
+#lcna-panel .lcna-row {
+  margin-bottom: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+#lcna-panel [data-role="bio"] {
+  display: inline-block;
+  max-width: 100%;
+}
+
+#lcna-panel textarea {
+  width: 100%;
+  min-height: 136px;
+  resize: vertical;
+  border: 1px solid #c9d2dc;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  margin-top: 8px;
+  box-sizing: border-box;
+}
+
+#lcna-panel .lcna-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#lcna-panel button {
+  border: none;
+  background: #0a66c2;
+  color: white;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#lcna-panel button[data-action="refresh"] {
+  background: #334155;
+}
+
+#lcna-panel button[data-action="copy"] {
+  background: #1f8f5f;
+}
+
+#lcna-panel small {
+  display: block;
+  margin-top: 8px;
+  color: #6b7280;
+  line-height: 1.4;
+}
